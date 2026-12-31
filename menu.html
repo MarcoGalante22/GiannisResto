@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171914">
+  <meta name="description" content="La carta de Gianni's Cucina & Social Club, Palermo.">
+  <title>La carta — Gianni's</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="menu.css">
+</head>
+<body class="menu-page">
+  <header class="site-header menu-header">
+    <a class="wordmark" href="index.html"><span class="wordmark-main">GIANNI'S</span><span class="wordmark-sub">CUCINA & SOCIAL CLUB</span></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav"><a href="index.html#filosofia">La casa</a><a href="index.html#especialidades">Especialidades</a><a href="menu.html">La carta</a><a href="index.html#visitanos">Encontranos</a><a class="nav-cta" href="https://giannis.wokiapp.com/" target="_blank" rel="noopener">Reservar mesa</a></nav>
+  </header>
+  <main>
+    <section class="menu-hero">
+      <div class="menu-hero-image"></div><div class="menu-hero-overlay"></div>
+      <div class="menu-hero-inner reveal"><p class="eyebrow"><span></span> CUCINA & SOCIAL CLUB</p><h1>La <em>carta.</em></h1><p>Una invitación a elegir, probar y compartir.</p></div>
+      <a class="back-home" href="index.html">VOLVER A GIANNI'S</a>
+    </section>
+    <section class="menu-content">
+      <div class="menu-topline"><div><span class="section-index">UNA CARTA VIVA <i>—</i> PALERMO</span><h2>Elegí tu <em>momento.</em></h2></div><p>La carta se actualiza directamente<br>desde nuestra cocina.</p></div>
+      <div class="menu-controls-wrap" id="menuControlsWrap">
+        <div class="menu-controls" id="menuControls">
+          <div class="category-tabs" id="categoryTabs" aria-label="Categorías"><button class="category-tab active" data-category="all">Todo</button></div>
+          <label class="search-box"><span>⌕</span><input id="menuSearch" type="search" placeholder="Buscar un plato..." autocomplete="off"><kbd>ESC</kbd></label>
+        </div>
+      </div>
+      <div id="menuStatus" class="menu-status" role="status" aria-live="polite"><span class="loader-dot"></span> Preparando la carta…</div>
+      <div id="menuSections" class="menu-sections"></div>
+      <div id="menuError" class="menu-error" hidden><span class="error-symbol">G.</span><h3>La carta no está disponible por el momento.</h3><p>No pudimos conectar con nuestra planilla. Revisá tu conexión e intentá nuevamente.</p><button id="retryMenu" class="button button-dark">Volver a intentar ↻</button></div>
+      <div id="emptyMenu" class="empty-menu" hidden>No encontramos platos con esa búsqueda.</div>
+      <div class="menu-footnote">LOS PRECIOS Y LA DISPONIBILIDAD PUEDEN VARIAR.</div>
+    </section>
+    <section class="menu-booking"><p>UNA MESA TE ESTÁ ESPERANDO</p><a href="https://giannis.wokiapp.com/" target="_blank" rel="noopener">Reservá tu lugar</a></section>
+  </main>
+  <footer class="footer"><a class="wordmark footer-brand" href="index.html"><span class="wordmark-main">GIANNI'S</span><span class="wordmark-sub">CUCINA & SOCIAL CLUB</span></a><div class="footer-mid"><span>PALERMO · BUENOS AIRES</span><span>UNA MESA, MUCHAS HISTORIAS.</span></div><div class="footer-social"><a href="https://www.instagram.com/giannispalermo/" target="_blank" rel="noopener">INSTAGRAM</a><a href="https://wa.me/5491165874967" target="_blank" rel="noopener">WHATSAPP</a></div><div class="footer-bottom"><span>© GIANNI'S 2026</span><a href="#">VOLVER ARRIBA</a></div></footer>
+  <script src="app.js"></script><script src="menu.js"></script>
+</body>
+</html>
